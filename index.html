@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Building a Better Digital Environment</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f5ee;
+    color: #28382d;
+    line-height: 1.8;
+}
+
+header {
+    background-color: #405b47;
+    color: white;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+header h1 {
+    font-size: clamp(32px, 5vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+header p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+nav {
+    background-color: #e0e8dc;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: #304536;
+    margin: 6px 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 14px;
+    border-left: 6px solid #80977b;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #405b47;
+    line-height: 1.3;
+}
+
+h3 {
+    color: #405b47;
+}
+
+.icon {
+    font-size: 36px;
+}
+
+.priority {
+    background-color: #e8eee4;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.lifecycle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.stage {
+    background-color: #405b47;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1 1 110px;
+}
+
+.references p {
+    padding-left: 25px;
+    text-indent: -25px;
+    overflow-wrap: anywhere;
+}
+
+a {
+    color: #365b40;
+}
+
+a:focus-visible {
+    outline: 3px solid #405b47;
+    outline-offset: 4px;
+}
+
+footer {
+    background-color: #405b47;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <p>IT 248 | Final Project</p>
+    <h1>Building a Better Digital Environment</h1>
+    <p>Creating digital environments that are organized, reliable, accessible, and trustworthy.</p>
+    <p>By Sofia Guevara</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#systems">Systems Design</a>
+    <a href="#content">Information Architecture</a>
+    <a href="#experience">User Experience</a>
+    <a href="#security">Security</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#references">References</a>
+</nav>
+
+<main>
+
+<section>
+    <h2>Introduction</h2>
+    <p>Creating a successful digital environment involves more than making a website look good. It requires planning, organization, research, and an understanding of what users need. As the lead architect of a development team, I would focus on four main areas: systems design, information architecture, user experience, and security. These areas work together to create a positive and reliable digital experience.</p>
+</section>
+
+<section id="systems">
+    <div class="icon" aria-hidden="true">&#9881;</div>
+    <h2>01. Systems Design, Engineering, and Organization</h2>
+
+    <p class="priority">My priority: Reliability and organization</p>
+
+    <p>I would prioritize creating a system that is reliable, organized, and easy to maintain. Before development begins, I would make sure that the team understands the goals of the project and their individual responsibilities.</p>
+
+    <p>This is important because poor planning can lead to technical problems, confusion, and unnecessary work. Amazon Web Services (n.d.) emphasizes the importance of reliability and other architectural practices when developing digital systems.</p>
+
+    <h3>How I would implement this:</h3>
+    <ul>
+        <li>Create a clear project plan.</li>
+        <li>Assign responsibilities to team members.</li>
+        <li>Test the system before launching it.</li>
+        <li>Prepare backups and recovery plans.</li>
+        <li>Continue maintaining and improving the system.</li>
+    </ul>
+</section>
+
+<section id="content">
+    <div class="icon" aria-hidden="true">&#128193;</div>
+    <h2>02. Content and Information Architecture</h2>
+
+    <p class="priority">My priority: Clear organization and easy navigation</p>
+
+    <p>I would prioritize organizing information in a way that makes sense to users. A website should have clear categories, simple headings, and navigation that helps people find what they are looking for.</p>
+
+    <p>When information is difficult to find, users can become frustrated and leave the website. Information architecture helps developers organize content based on users' needs and expectations (Nielsen Norman Group, 2022).</p>
+
+    <h3>How I would implement this:</h3>
+    <ul>
+        <li>Create a sitemap before developing the website.</li>
+        <li>Organize related information into categories.</li>
+        <li>Use clear and familiar navigation labels.</li>
+        <li>Remove unnecessary or outdated content.</li>
+        <li>Test whether users can easily find information.</li>
+    </ul>
+</section>
+
+<section id="experience">
+    <div class="icon" aria-hidden="true">&#128187;</div>
+    <h2>03. User Experience and Visual Design</h2>
+
+    <p class="priority">My priority: Usability and accessibility</p>
+
+    <p>I would prioritize creating a website that is visually appealing but also easy for people to use. A good design should help users complete their tasks instead of making things more complicated.</p>
+
+    <p>Nielsen's (1994) usability principles emphasize the importance of consistency, clear communication, and preventing user errors. Accessibility guidelines also help developers create websites that people with different abilities can use (World Wide Web Consortium, 2023).</p>
+
+    <h3>How I would implement this:</h3>
+    <ul>
+        <li>Use readable fonts and contrasting colors.</li>
+        <li>Keep the design consistent across pages.</li>
+        <li>Make the website work on phones and computers.</li>
+        <li>Include alternative text for informative images.</li>
+        <li>Conduct usability testing and make improvements based on feedback.</li>
+    </ul>
+</section>
+
+<section id="security">
+    <div class="icon" aria-hidden="true">&#128274;</div>
+    <h2>04. Security and Ethics</h2>
+
+    <p class="priority">My priority: Protecting users and their personal information</p>
+
+    <p>I believe users should feel safe when interacting with a digital environment. As a lead architect, I would prioritize protecting personal information and being transparent about how user data is collected and used.</p>
+
+    <p>The National Institute of Standards and Technology (2020) provides guidance for identifying and managing privacy risks. Considering privacy early in development can help protect users and build trust.</p>
+
+    <h3>How I would implement this:</h3>
+    <ul>
+        <li>Only collect information that is necessary.</li>
+        <li>Clearly explain how personal information is used.</li>
+        <li>Use secure connections and appropriate access controls.</li>
+        <li>Regularly update and review security measures.</li>
+        <li>Avoid misleading or manipulative design choices.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>The Project Life Cycle</h2>
+
+    <p>All four priorities should be considered throughout the development process, not just after a website is completed.</p>
+
+    <div class="lifecycle" aria-label="Project life cycle: research, plan, design, develop, test, and improve">
+        <div class="stage">1. Research</div>
+        <div class="stage">2. Plan</div>
+        <div class="stage">3. Design</div>
+        <div class="stage">4. Develop</div>
+        <div class="stage">5. Test</div>
+        <div class="stage">6. Improve</div>
+    </div>
+
+    <p>Research helps identify users' needs. Planning and design help organize the system and its content. Development brings those ideas to life, while testing identifies problems. Continuous improvement helps the digital environment remain useful and reliable over time.</p>
+</section>
+
+<section id="reflection">
+    <h2>Final Reflection</h2>
+
+    <p>Throughout this course, I learned that creating a digital environment involves many different decisions. Before developing a website, it is important to understand who will use it, what information they need, and how they will interact with it.</p>
+
+    <p>If I were leading a development team, I would advocate for reliability, organization, accessibility, and security throughout the entire project. I believe these priorities are equally important because a website can look beautiful but still be unsuccessful if it is confusing, unreliable, or unsafe.</p>
+
+    <p>My overall goal would be to create a digital environment that puts users first and continues to improve based on their needs and feedback.</p>
+</section>
+
+<section id="references" class="references">
+    <h2>References</h2>
+
+    <p>Amazon Web Services. (n.d.). <i>What is AWS Well-Architected Framework?</i> <a href="https://docs.aws.amazon.com/wellarchitected/latest/userguide/waf.html">https://docs.aws.amazon.com/wellarchitected/latest/userguide/waf.html</a></p>
+
+    <p>National Institute of Standards and Technology. (2020). <i>NIST privacy framework: A tool for improving privacy through enterprise risk management, version 1.0.</i> <a href="https://doi.org/10.6028/NIST.CSWP.01162020">https://doi.org/10.6028/NIST.CSWP.01162020</a></p>
+
+    <p>Nielsen, J. (1994). <i>10 usability heuristics for user interface design.</i> Nielsen Norman Group. <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">https://www.nngroup.com/articles/ten-usability-heuristics/</a></p>
+
+    <p>Nielsen Norman Group. (2022). <i>Information architecture: Study guide.</i> <a href="https://www.nngroup.com/articles/ia-study-guide/">https://www.nngroup.com/articles/ia-study-guide/</a></p>
+
+    <p>World Wide Web Consortium. (2023, October 5). <i>Web content accessibility guidelines (WCAG) 2.2.</i> <a href="https://www.w3.org/TR/2023/REC-WCAG22-20231005/">https://www.w3.org/TR/2023/REC-WCAG22-20231005/</a></p>
+</section>
+
+</main>
+
+<footer>
+    <p>Sofia Guevara | Central Washington University</p>
+    <p>IT 248: Digital Environments | Fall 2026</p>
+</footer>
+
+</body>
+</html>
